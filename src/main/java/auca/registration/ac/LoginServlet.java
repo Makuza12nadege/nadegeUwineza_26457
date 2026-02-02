@@ -24,7 +24,7 @@ public class LoginServlet extends HttpServlet {
 
         if (password == null || password.length() < 8) {
             out.println("Hello " + username +
-                    ", your password is weak. Try a strong one.");
+                    ", your password is weak . Try a strong one.");
         } else {
             out.println("Welcome " + username);
         }
